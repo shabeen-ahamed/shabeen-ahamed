@@ -37,4 +37,4 @@ I am a Genomic Science postgraduate (Central University of Kerala) with a B.Sc. 
 | 7 | Myeloid Trajectory & Transcription-Factor Activity | Paul et al. 2015, Scanpy PAGA/pseudotime, `decoupler` | Planned |
 | 8 | 3D Structural Mapping of *TP53* Missense Variants | AlphaMissense, AlphaFold DB, ClinVar, `py3Dmol` | Planned |
 | 9 | South Asian Pharmacogenomics Atlas | ClinPGx/CPIC + gnomAD v4 actionable drug–gene variants | Planned |
-| 10 | South Asian Population Genetics Mini-Study (chr22) | 1000 Genomes Phase 3 (GIH, PJL, BEB, STU, ITU) | Planned |
+| 10 | South Asian Population Genetics Mini-Study (chr22) | PLINK 2, bcftools/tabix, Python (`pandas`, `matplotlib`, `scipy`) \| 1000 Genomes Phase 3 (`n=799`, chr22 & *HBB*), PCA, Hudson $F_{st}$ & GWAS stratification | [Completed (southasia-popgen)](https://github.com/shabeen-ahamed/southasia-popgen]) |
