@@ -28,7 +28,7 @@ I am a Genomic Science postgraduate (Central University of Kerala) with a B.Sc. 
 
 | # | Project | Core Focus & Tools | Status |
 | :---: | :--- | :--- | :---: |
-| 1 | [**PBMC 3k Single-Cell RNA-seq & Cell–Cell Signalling**](https://github.com/shabeen-ahamed/pbmc3k-scanpy) | Scanpy QC, UMAP/Leiden, LIANA+ ligand–receptor analysis, ML classifier | Live |
+| 1 | PBMC 3k Single-Cell RNA-seq & Cell–Cell Signalling | Scanpy QC, UMAP/Leiden, LIANA+ ligand-receptor analysis, ML classifier | [Completed (pbmc-3k-scanpy)](https://github.com/shabeen-ahamed/pbmc3k-scanpy) |
 | 2 | **Haemoglobinopathy Variant Atlas** (`HBB`, `HBA1`, `HBA2`) | ClinVar, gnomAD v4 GraphQL API, Python (`pandas`, `matplotlib`, `scikit-learn`) | [Completed (`hbb-variant-atlas`)](https://github.com/shabeen-ahamed/hbb-variant-atlas) |
 | 3 | Reproducible RNA-seq Pipeline | Snakemake, Conda, Docker, MultiQC, GitHub Actions CI | Planned |
 | 4 | Breast Cancer Bulk RNA-seq, Pathways & Survival | TCGA-BRCA (UCSC Xena), PyDESeq2, GSEApy, `lifelines` | Planned |
